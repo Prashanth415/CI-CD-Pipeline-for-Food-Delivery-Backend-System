@@ -106,7 +106,7 @@ WebContent/
 https://drive.google.com/file/d/1LPYwRGPlKwSD4T0c5458ea89zLA6ANHj/view
 
 💻 GitHub Repository:
-https://github.com/Prashanth415/FoodAppWebApplication
+https://github.com/Prashanth415/CI-CD-Pipeline-for-Food-Delivery-Backend-System
 
 ---
 
