@@ -27,5 +27,5 @@ jobs:
     - name: Package Application
       run: mvn package
 
-    - name: Run Application (Demo Deploy)
-      run: nohup java -jar target/*.jar &
+    - name: Verify JAR File
+      run: ls target/
